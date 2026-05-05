@@ -1,0 +1,9 @@
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0,<2
+rank-bm25>=0.2.2
+pypdf>=4.2.0
+gradio>=4.31.0,<7
+groq>=0.9.0
+numpy>=1.26,<3
+arxiv>=2.0.0
+pytest>=8.0.0

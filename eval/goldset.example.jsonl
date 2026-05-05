@@ -1,0 +1,3 @@
+{"qid": "q01", "question": "How does ORB-SLAM detect loop closures?", "answerable": true, "relevant_ids": [42, 117]}
+{"qid": "q02", "question": "What does LIO-SAM optimize in its factor graph?", "answerable": true, "relevant_ids": [203]}
+{"qid": "q99", "question": "Which paper in this corpus proves teleportation-based SLAM?", "answerable": false, "relevant_ids": []}
