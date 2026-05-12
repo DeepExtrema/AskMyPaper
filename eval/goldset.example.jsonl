@@ -1,3 +1,3 @@
-{"qid": "q01", "question": "How does ORB-SLAM detect loop closures?", "answerable": true, "relevant_ids": [42, 117]}
-{"qid": "q02", "question": "What does LIO-SAM optimize in its factor graph?", "answerable": true, "relevant_ids": [203]}
-{"qid": "q99", "question": "Which paper in this corpus proves teleportation-based SLAM?", "answerable": false, "relevant_ids": []}
+{"qid": "q01", "question": "What evidence supports the main claim?", "answerable": true, "relevant_ids": [42, 117]}
+{"qid": "q02", "question": "What method does the document recommend?", "answerable": true, "relevant_ids": [203]}
+{"qid": "q99", "question": "Which document proves an unrelated fictional claim?", "answerable": false, "relevant_ids": []}

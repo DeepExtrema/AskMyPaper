@@ -19,7 +19,7 @@ MANIFEST_PATH = PAPERS_DIR / "manifest.json"
 GOLDSET_PATH = EVAL_DIR / "goldset.jsonl"
 RESULTS_PATH = EVAL_DIR / "results.json"
 
-DEFAULT_ARXIV_QUERY = 'cat:cs.RO AND (SLAM OR "visual odometry" OR "sensor fusion")'
+DEFAULT_ARXIV_QUERY = os.getenv("ARXIV_QUERY", "all:research")
 DEFAULT_EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "all-MiniLM-L6-v2")
 DEFAULT_GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 

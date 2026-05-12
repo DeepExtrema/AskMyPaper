@@ -1,14 +1,14 @@
-# Hybrid Retrieval RAG over Robotics Papers
+# Hybrid Retrieval RAG over PDF Documents
 
 ## Problem & Corpus
 
-This project builds an information retrieval system over a robotics and SLAM paper corpus. The corpus is intended to contain 30-50 arXiv PDFs from `cs.RO` matching SLAM, visual odometry, and sensor fusion topics. The system answers research questions by retrieving evidence passages first and generating only from those passages.
+This project builds an information retrieval system over a PDF document corpus. The corpus can contain research papers, manuals, reports, policies, notes, or other PDFs with extractable text. The system answers questions by retrieving evidence passages first and generating only from those passages.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    PDFs[PDF papers] --> Extract[PDF text extraction]
+    PDFs[PDF documents] --> Extract[PDF text extraction]
     Extract --> Chunks[Page-aware 500-word chunks]
     Chunks --> BM25[BM25 sparse index]
     Chunks --> FAISS[FAISS dense index]
@@ -37,8 +37,8 @@ The evaluation compares BM25-only, dense-only, and hybrid RRF retrieval on a man
 
 ## Limitations
 
-The initial goldset is self-seeded from system retrieval results, which can bias the evaluation toward retrievers that already surface the candidate passages. The corpus is small and focused on a narrow robotics subset. The current metrics evaluate retrieval quality, not full answer faithfulness or citation correctness.
+The initial goldset is self-seeded from system retrieval results, which can bias the evaluation toward retrievers that already surface the candidate passages. Small or narrow corpora may not represent broader document collections. The current metrics evaluate retrieval quality, not full answer faithfulness or citation correctness.
 
 ## Future Work
 
-Future improvements include cross-encoder reranking over the hybrid top-20, query expansion before RRF fusion, a broader robotics corpus, and a separate LLM-based faithfulness grader for generated answers.
+Future improvements include cross-encoder reranking over the hybrid top-20, query expansion before RRF fusion, a broader document corpus, and a separate LLM-based faithfulness grader for generated answers.

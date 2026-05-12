@@ -1,1 +1,1 @@
-"""Hybrid retrieval RAG over robotics papers."""
+"""Hybrid retrieval RAG over PDF documents."""

@@ -19,10 +19,10 @@ class AppTests(unittest.TestCase):
             patch("src.app.hybrid_search", return_value=[]) as search,
             patch("src.app.generate", return_value="answer"),
         ):
-            answer, _ = ask("What is SLAM?", top_n=5.0)
+            answer, _ = ask("What is the policy?", top_n=5.0)
 
         self.assertEqual(answer, "answer")
-        search.assert_called_once_with("What is SLAM?", top_n=5)
+        search.assert_called_once_with("What is the policy?", top_n=5)
         self.assertIs(type(search.call_args.kwargs["top_n"]), int)
 
 

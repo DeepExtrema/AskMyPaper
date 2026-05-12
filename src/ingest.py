@@ -137,7 +137,7 @@ def ingest_papers(
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Download and chunk robotics PDFs.")
+    parser = argparse.ArgumentParser(description="Download and chunk PDF documents.")
     parser.add_argument("--download", action="store_true", help="Download PDFs from arXiv first.")
     parser.add_argument("--query", default=DEFAULT_ARXIV_QUERY)
     parser.add_argument("--max-results", type=int, default=40)

@@ -21,7 +21,7 @@ def format_sources(chunks: list[dict[str, object]], preview_chars: int = 500) ->
 def ask(query: str, top_n: int = 5) -> tuple[str, str]:
     query = (query or "").strip()
     if not query:
-        return "Enter a question about the paper corpus.", ""
+        return "Enter a question about the document corpus.", ""
     top_n = int(top_n)
     try:
         chunks = hybrid_search(query, top_n=top_n)
@@ -37,7 +37,7 @@ def create_demo():
     import gradio as gr
 
     with gr.Blocks(title="Ask My Papers") as demo:
-        gr.Markdown("# Ask My Papers - Hybrid RAG over Robotics Literature")
+        gr.Markdown("# Ask My Papers - Hybrid RAG over PDF Documents")
         question = gr.Textbox(label="Question", lines=2)
         top_n = gr.Slider(label="Retrieved passages", minimum=3, maximum=10, value=5, step=1)
         button = gr.Button("Search", variant="primary")
