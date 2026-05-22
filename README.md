@@ -2,6 +2,11 @@
 
 Hybrid retrieval-augmented generation for a PDF document corpus. The system chunks PDFs, builds BM25 and FAISS dense indices, fuses both rankings with Reciprocal Rank Fusion, generates grounded answers with Groq, and evaluates BM25 vs dense vs hybrid retrieval.
 
+## Credits
+
+- Mentor: [Professor Ahmet Yuksel](https://github.com/ahmetcemyuxel)
+- Collaborator: [Shaolong Lin](https://github.com/ShaolongLin76)
+
 ## How The Pipeline Works
 
 This project is a **hybrid RAG** system. RAG means:
